@@ -1,0 +1,32 @@
+{
+    "rate": 0.02,
+    "num_edge_types": 3,
+    "variable_nodes": {
+        "frac": [0.0225, 0.0175, 0.96],
+        "degree": [
+            [2, 52, 0],
+            [3, 57, 0],
+            [0, 0, 1]
+        ],
+        "r": 1
+    },
+    "check_nodes": {
+        "frac": [0.0165, 0.0035, 0.2475, 0.7125],
+        "degree": [
+            [4, 0, 0],
+            [9, 0, 0],
+            [0, 3, 1],
+            [0, 2, 1]
+        ]
+    },
+    "source": "experiments/simulations/peg_multi_edge_simulation.py",
+    "candidate_matrices": [
+        "H_MET_R002_N2000.npz",
+        "H_MET_R002_N20000.npz",
+        "H_MET_R002_N32000.npz",
+        "H_MET_R002_N200000.npz",
+        "H_QC_MET_R002_N20000_q10.npz",
+        "H_QC_MET_R002_N200000_q100.npz"
+    ],
+    "provenance_status": "Exact total-degree distribution and edge-count match. Edge-type assignments and original construction provenance not independently verified."
+}

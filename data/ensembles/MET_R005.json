@@ -1,0 +1,64 @@
+{
+    "rate": 0.05,
+    "num_edge_types": 3,
+    "variable_nodes": {
+        "frac": [
+            0.05625,
+            0.04375,
+            0.9
+        ],
+        "degree": [
+            [
+                2,
+                20,
+                0
+            ],
+            [
+                3,
+                25,
+                0
+            ],
+            [
+                0,
+                0,
+                1
+            ]
+        ],
+        "r": 1
+    },
+    "check_nodes": {
+        "frac": [
+            0.0265625,
+            0.0234375,
+            0.48125,
+            0.41875
+        ],
+        "degree": [
+            [
+                3,
+                0,
+                0
+            ],
+            [
+                7,
+                0,
+                0
+            ],
+            [
+                0,
+                2,
+                1
+            ],
+            [
+                0,
+                3,
+                1
+            ]
+        ]
+    },
+    "source": "rate005/generate_matrix_0.05.py",
+    "candidate_matrices": [
+        "H_MET_R005_N32000.npz"
+    ],
+    "provenance_status": "Edge-count compatible; exact matrix provenance not yet verified."
+}
